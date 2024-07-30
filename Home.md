@@ -1,1 +1,1 @@
-Welcome to the QuestToDo wiki!
+Welcome to the MyQuest wiki!
